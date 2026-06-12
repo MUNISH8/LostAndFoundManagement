@@ -1,0 +1,27 @@
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\Lost and Found.exe
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\Lost and Found.deps.json
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\Lost and Found.runtimeconfig.json
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\Lost and Found.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\Lost and Found.pdb
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost_and_Found.Properties.Resources.resources
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost_and_Found.Registration.resources
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.csproj.GenerateResource.cache
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.GeneratedMSBuildEditorConfig.editorconfig
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.AssemblyInfoInputs.cache
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.AssemblyInfo.cs
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.csproj.CoreCompileInputs.cache
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.dll
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\refint\Lost and Found.dll
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.pdb
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.genruntimeconfig.cache
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\ref\Lost and Found.dll
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost_and_Found.Login.resources
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and Found.csproj.AssemblyReference.cache
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\C\Lost and Found\Lost and Found\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost and.06843F85.Up2Date
+D:\C\Lost and Found\Lost and Found\obj\Debug\net10.0-windows\Lost_and_Found.DashBoard.resources
